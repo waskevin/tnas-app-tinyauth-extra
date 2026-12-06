@@ -1,0 +1,13 @@
+services:
+  app:
+    image: ghcr.io/steveiliop56/tinyauth:v3.0.0
+    ports:
+      - "3000:3000"
+    environment:
+      SECRET: ${SECRET:?set_a_32_character_runtime_secret_before_start}
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      PORT: ${PORT:-3000}
+      USERS: ${USERS:?set_a_bcrypt_user_entry_before_start}
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
