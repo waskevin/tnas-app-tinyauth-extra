@@ -11,3 +11,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
   HTTP authentication mode is packaged.
 - Real NAS evidence: `publish/extra100-tinyauth-runtime-retry4-20261203.json`
 - Submission status: offline_only_not_submitted
+- App IDs: `tinyauth-extra-tnas`, `tinyauth-extra-tnas-arm64`
+- Package version: `1.0.1`
